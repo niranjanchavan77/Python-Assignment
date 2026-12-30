@@ -1,0 +1,4 @@
+hello goodmorning
+Python is easy.
+Python is powerful.
+Correct Python program.
